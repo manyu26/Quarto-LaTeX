@@ -1,4 +1,5 @@
-Quarto + LaTeX Dev Container for Academic Writing
+# Quarto + LaTeX Dev Container for Academic Writing
+
 This repository provides a complete development environment for academic manuscript writing using Quarto and LaTeX, optimized for GitHub Codespaces.
 
 🚀 Quick Start
